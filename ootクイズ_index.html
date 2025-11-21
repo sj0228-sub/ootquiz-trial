@@ -1,0 +1,47 @@
+<!DOCTYPE html>　　<!-- htmlだって教えるやつ -->
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">　<!-- 文字コード？の設定　日本語ならこれらしい -->
+    <meta name="viewport" content="width=device-width,initial-scale=1.0"> <!-- スマホとかタブレットに合わせて画面の大きさ変えてねってやつ -->
+    <meta name="robots" content="noindex, nofollow"> <!--検索避け-->
+    <title>時のオカリナクイズ</title>
+    <link rel="stylesheet" href="styles_ootクイズ.css">　　<!--cssファイルを読み込めってやつ -->
+</head>
+
+<body>
+
+    <div class="container" id="container">　<!--弁当箱の中身と弁当箱の名前がcontainer cもjも動く -->　
+        <!-- 全問題数表示 -->
+        <div class="quiz-info">
+         全<span id="total-questions"></span>問
+        </div>
+
+        <h1>時オカクイズ</h1>　　<!--最も大きな見出し -->
+
+        <div class="quiz-container" id="quiz-container">
+            <div class="question-number" id="question-number"></div>
+            <div class="question" id="question"></div>
+            <div class="grid-container" id="choices-container"></div>
+        </div>
+
+        <div class="result-section" id="answer-section">
+            <h2>回答結果</h2>　　<!--２番目に大きな見出し -->
+            <p id="answer-result"></p>
+            <div id="next-question" onclick="nextQuestion()">次の問題へ</div>
+        </div>
+
+        <div id="final-result" class="final-section">
+            <h2>最終結果</h2>
+            <p id="score"></p>
+            <div id="restart-quiz" onclick="restartQuiz()">もう一度遊ぶ</div>
+        </div>
+    </div>
+
+    <!-- 先に問題ファイルを読み込む -->
+    <script src="ootクイズ_quizData.js"></script>
+    <!-- 次にメインのスクリプトを読み込む -->
+    <script src="ootクイズ_script.js"></script>
+</body>
+
+</html>
